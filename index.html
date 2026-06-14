@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Test Repo</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #00d2ff, #3a7bd5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: fadeIn 1s ease;
+        }
+        p {
+            font-size: 1.2rem;
+            color: #a8b2d1;
+            max-width: 600px;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            animation: fadeIn 1s ease 0.3s both;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            max-width: 500px;
+            margin-bottom: 2rem;
+            animation: fadeIn 1s ease 0.6s both;
+        }
+        .feature {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 1.5rem;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s, background 0.3s;
+        }
+        .feature:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.1);
+        }
+        .feature .icon { font-size: 2rem; margin-bottom: 0.5rem; }
+        .feature .label { font-size: 0.9rem; color: #8892b0; }
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            background: linear-gradient(45deg, #00d2ff, #3a7bd5);
+            color: #fff;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeIn 1s ease 0.9s both;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0,210,255,0.3);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <h1>My Test Repo</h1>
+    <p>🚀 通过 Codex CLI 创建的 GitHub 仓库 — AI 驱动的自动化开发体验</p>
+    <div class="features">
+        <div class="feature">
+            <div class="icon">✨</div>
+            <div class="label">AI 代码生成</div>
+        </div>
+        <div class="feature">
+            <div class="icon">🔧</div>
+            <div class="label">自动 Git 操作</div>
+        </div>
+        <div class="feature">
+            <div class="icon">📦</div>
+            <div class="label">快速初始化</div>
+        </div>
+        <div class="feature">
+            <div class="icon">🌐</div>
+            <div class="label">GitHub 集成</div>
+        </div>
+    </div>
+    <a class="btn" href="https://github.com/lancelotsh51sh/my-test-repo" target="_blank">查看 GitHub 仓库 →</a>
+</body>
+</html>
